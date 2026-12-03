@@ -1,5 +1,7 @@
 # Nagar — Simulate Society. Understand the Economy.
 
+Prototype for Aethermind 2026, organised by BRAC.
+
 Nagar is a frontend-only interactive concept for exploring how economic events could affect fictional households in a virtual city. This polished prototype uses a miniature city, scripted scenario playback, example citizen profiles, and authored economic insights to make complex ideas easier to explore.
 
 ## The problem

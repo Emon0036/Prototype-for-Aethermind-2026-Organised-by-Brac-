@@ -34,7 +34,13 @@ npm run dev
 
 ```bash
 npm run build
-npm run preview
+git fetch origin
+git switch master
+git merge origin/main --allow-unrelated-histories
+# Resolve conflicts, then:
+git add .
+git commit
+git push origin HEAD:main
 ```
 
 The static production output is written to `dist`.

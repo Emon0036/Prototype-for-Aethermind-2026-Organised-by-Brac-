@@ -1,4 +1,4 @@
-# Nagar — Simulate Society. Understand the Economy.
+# EcoSim — Simulate Society. Understand the Economy.
 
 Prototype for Aethermind 2026, organised by BRAC.
 

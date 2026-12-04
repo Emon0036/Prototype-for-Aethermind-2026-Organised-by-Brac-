@@ -67,3 +67,7 @@ The interface presents Agent-Based Simulation, A* Search, Constraint Satisfactio
 This repository contains a frontend-only interactive UI prototype of Nagar. All citizens, economic scenarios, financial indicators, charts, animations, and insights are fictional, predefined demonstration content. No backend, database, external integration, trained AI model, pathfinding algorithm, constraint solver, or functional economic simulation engine is implemented in this repository. Core system development is planned for the official hackathon development period.
 
 All figures are fictional examples and must not be interpreted as actual Bangladesh economic statistics or validated predictions. Interactions switch among static snapshots and control presentation; they do not calculate economic consequences.
+
+## AI tool used
+
+GitHub Copilot was used as an AI coding assistant during development. The prototype itself does not use an AI model.
